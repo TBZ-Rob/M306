@@ -8,3 +8,7 @@
 
 ## Unterricht 2 - 17.11.2026
 
+## Unterricht _ - 08.12.2026
+![alt text](Entscheidungsmethoden.JPG)
+![alt text](Fallen.JPG)
+![alt text](<shared image (2).jpg>)
